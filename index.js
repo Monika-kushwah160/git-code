@@ -15,3 +15,6 @@ function add(a, b) {
 }
 
 module.exports.add = add;   
+
+let city ="New York";
+console.log(`Welcome to ${city}.`);
