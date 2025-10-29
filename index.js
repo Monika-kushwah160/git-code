@@ -9,3 +9,9 @@ module.exports = { greet };
 
 const age =22;
 console.log(`You are ${age} years old.`);
+
+function add(a, b) {
+    return a + b;
+}
+
+module.exports.add = add;   
